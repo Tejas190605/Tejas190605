@@ -19,8 +19,8 @@ I build practical software systems across **AI/ML, NLP, Python backend APIs, ful
 
 ## Featured Projects
 
-1. **[InvestiGraphAI](https://github.com/Tejas190605/InvestiGraphAI)** — Graph-based investigation workspace for entity resolution, relationship analysis, anomaly detection, and evidence management (FastAPI, Next.js, NetworkX, Pytest, Playwright).
-2. **[CodeSage AI](https://github.com/Tejas190605/CodesageAI)** — AI-assisted GitHub code review and repository intelligence platform with automated PR analysis, policy engine, JWT/RBAC auth, and async worker queues (FastAPI, Next.js, Celery, LLM Providers, Pytest).
+1. **[InvestiGraphAI](https://github.com/Tejas190605/InvestiGraphAI)** — Graph-based investigation workspace for entity resolution, relationship analysis, anomaly detection, and evidence management (FastAPI, Next.js, NetworkX, Pytest, Playwright) — [Live Frontend](https://investigraph-ai.vercel.app).
+2. **[CodeSage AI](https://github.com/Tejas190605/CodesageAI)** — AI-assisted GitHub code review and repository intelligence platform with automated PR analysis, policy engine, JWT/RBAC auth, and async worker queues (FastAPI, Next.js, Celery, LLM Providers, Pytest) — [Live Frontend](https://frontend-eta-seven-m7bx9umj7l.vercel.app).
 3. **[RailHelpAI](https://github.com/Tejas190605/RailHelpAI)** — Railway complaint intelligence platform for classification, entity extraction, incident clustering, and operational analytics (FastAPI, Streamlit, OCR, scikit-learn).
 4. **[PlanMind AI](https://github.com/Tejas190605/PlanMind)** — AI-assisted floor-plan analysis application with interactive 2D and 3D visualization (React, TypeScript, Three.js, Vite) — [Live App](https://plan-mind.vercel.app).
 5. **[LexExtract](https://github.com/Tejas190605/LexExtract)** — Legal document analysis application for keyword extraction, document search, and content comparison (FastAPI, React, NLP) — [Live App](https://tejas190605.github.io/LexExtract/) | [API Health](https://lexextract-backend.onrender.com/health).
@@ -31,11 +31,11 @@ I build practical software systems across **AI/ML, NLP, Python backend APIs, ful
 ## Additional Projects
 
 7. **[Travelens](https://github.com/Tejas190605/travelens-tourism-review-analyzer)** — Tourism review analysis platform for sentiment classification, aspect extraction, and destination insights (FastAPI, React, NLP) — [Live App](https://tejas190605.github.io/travelens-tourism-review-analyzer/) | [API Health](https://travelens-backend.onrender.com/api/health).
-8. **[NutriChat AI](https://github.com/Tejas190605/NutriChat-AI)** — Nutrition tracking application combining meal analysis, AI-assisted insights, and WhatsApp webhook processing (FastAPI, Next.js, Celery, PostgreSQL; live Meta WhatsApp delivery requires Business approval).
+8. **[NutriChat AI](https://github.com/Tejas190605/NutriChat-AI)** — Nutrition tracking application combining meal analysis, AI-assisted insights, and WhatsApp webhook processing (FastAPI, Next.js, Celery, PostgreSQL; live Meta WhatsApp delivery requires Business approval) — [Live Frontend](https://nutrichat-ai.vercel.app).
 9. **[SmartAttendance](https://github.com/Tejas190605/SmartAttendance)** — Attendance management system with signed QR tokens, role-based portals, and Arduino Uno 16x2 I2C LCD serial integration (Flask, SQLite, Arduino C++; physical LCD requires local serial hardware).
-10. **[ProofHunt X](https://github.com/Tejas190605/ProofHunt-X)** — Sanitized public portfolio edition of a website-quality assessment and evidence-organization platform (FastAPI, React, Vite; external scanning disabled server-side in public mode).
-11. **[Runlytics AI](https://github.com/Tejas190605/Runlytics-AI)** — Running intelligence platform for activity ingestion, CSV import, goal tracking, and rolling training-volume analytics (FastAPI, Next.js, SQLAlchemy, Alembic).
-12. **[Aapda Matrix](https://github.com/Tejas190605/Aapda-Matrix)** — Disaster SOS triage prototype with rule-based severity classification and Leaflet incident map (Next.js, React, Leaflet; in-memory demonstration store, not a live dispatch service).
+10. **[ProofHunt X](https://github.com/Tejas190605/ProofHunt-X)** — Sanitized public portfolio edition of a website-quality assessment and evidence-organization platform (FastAPI, React, Vite; external scanning disabled server-side in public mode) — [Live Frontend](https://proofhunt-x.vercel.app).
+11. **[Runlytics AI](https://github.com/Tejas190605/Runlytics-AI)** — Running intelligence platform for activity ingestion, CSV import, goal tracking, and rolling training-volume analytics (FastAPI, Next.js, SQLAlchemy, Alembic) — [Live Frontend](https://runlytics-ai.vercel.app).
+12. **[Aapda Matrix](https://github.com/Tejas190605/Aapda-Matrix)** — Disaster SOS triage prototype with rule-based severity classification and Leaflet incident map (Next.js, React, Leaflet; in-memory demonstration store, not a live dispatch service) — [Live App](https://aapda-matrix-omega.vercel.app).
 
 ---
 
